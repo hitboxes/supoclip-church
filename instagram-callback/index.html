@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Connecting Instagram · SupoClip Church</title>
+<link rel="stylesheet" href="../style.css">
+<script>
+  // Instagram returns here after sign-in. SupoClip runs only on the church
+  // computer, so the sign-in result is handed to it there.
+  if (location.search) {
+    location.replace("http://localhost:3107/api/social/callback/instagram" + location.search);
+  }
+</script>
+</head>
+<body>
+<main>
+  <p class="back"><a href="../">← SupoClip Church</a></p>
+  <h1>Connecting Instagram</h1>
+  <p>This page hands an Instagram sign-in back to SupoClip Church on the church computer.
+  There is nothing to do here otherwise.</p>
+</main>
+</body>
+</html>
